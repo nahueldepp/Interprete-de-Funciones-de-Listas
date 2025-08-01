@@ -5,9 +5,10 @@ make all
 ```
 Sentincias:
 ```
-defl
-deff
-apply
-search
-exit
+defl L1 = [z,X,y];
+deff F = f1 f2 <f3 f4>...;
+apply F [x,Y,z];
+apply F L1;
+search {L1,L2;l3,l4};
+exit;
 ```
